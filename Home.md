@@ -11,4 +11,4 @@
 ## 參考
 
 1. https://github.com/cccnqu/wp106a/wiki
-2. https://github.com/cccnqu/wp106a/
+2. [原始專案程式區](https://github.com/cccnqu/wp106a/)

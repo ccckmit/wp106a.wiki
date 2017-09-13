@@ -6,3 +6,9 @@
 * 學習使用 github 
     * fork 功能
     * markdown 撰寫
+
+
+## 參考
+
+1. https://github.com/cccnqu/wp106a/wiki
+2. https://github.com/cccnqu/wp106a/
